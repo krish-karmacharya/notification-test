@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:10:46.291Z",
+  "updated": "2026-11-29T07:46:45.749Z",
   "mode": "live",
   "sources": {
     "nepal-police-1141": {
@@ -17,8 +17,8 @@
     "open-meteo-fallback": {
       "name": "Open-Meteo rain forecast (unofficial fallback)",
       "tab": "weather",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "fetch failed"
     },
     "bipad-alerts": {
       "name": "BIPAD / NDRRMA alerts",
