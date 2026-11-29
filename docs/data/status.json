@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:46:45.749Z",
+  "updated": "2026-11-29T16:38:28.812Z",
   "mode": "live",
   "sources": {
     "nepal-police-1141": {
@@ -17,14 +17,14 @@
     "open-meteo-fallback": {
       "name": "Open-Meteo rain forecast (unofficial fallback)",
       "tab": "weather",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 4
     },
     "bipad-alerts": {
       "name": "BIPAD / NDRRMA alerts",
       "tab": "alerts",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   }
 }
