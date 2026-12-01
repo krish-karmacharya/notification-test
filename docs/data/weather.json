@@ -1,44 +1,44 @@
 {
-  "updated": "2026-11-30T14:53:19.987Z",
+  "updated": "2026-12-01T05:21:11.110Z",
   "stale": false,
   "items": [
     {
-      "id": "55e6dec96a15",
+      "id": "37a598dde3f9",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
       "title": "Kathmandu: no heavy rain expected (3-day peak 0 mm)",
-      "body": "2026-11-30: 0 mm rain, 9.4–20.8°C; 2026-12-01: 0 mm rain, 9.8–19.9°C; 2026-12-02: 0 mm rain, 10.3–20.5°C",
+      "body": "2026-12-01: 0 mm rain, 9.2–19.8°C; 2026-12-02: 0 mm rain, 9.1–20°C; 2026-12-03: 0 mm rain, 9.3–21.8°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-11-30",
+      "time": "2026-12-01",
       "severity": "info",
       "place": "Kathmandu"
     },
     {
-      "id": "1ced8845ff7d",
+      "id": "df78d32aebe0",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
       "title": "Pokhara: no heavy rain expected (3-day peak 0 mm)",
-      "body": "2026-11-30: 0 mm rain, 10.5–21.4°C; 2026-12-01: 0 mm rain, 10.4–20.8°C; 2026-12-02: 0 mm rain, 10.6–20.4°C",
+      "body": "2026-12-01: 0 mm rain, 10.1–20.7°C; 2026-12-02: 0 mm rain, 10.2–20.2°C; 2026-12-03: 0 mm rain, 11–22.5°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-11-30",
+      "time": "2026-12-01",
       "severity": "info",
       "place": "Pokhara"
     },
     {
-      "id": "dc8452bb0795",
+      "id": "73cbbdc1eb96",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
       "title": "Biratnagar: no heavy rain expected (3-day peak 0 mm)",
-      "body": "2026-11-30: 0 mm rain, 15.3–27.3°C; 2026-12-01: 0 mm rain, 15.3–25.6°C; 2026-12-02: 0 mm rain, 14.9–25.6°C",
+      "body": "2026-12-01: 0 mm rain, 15.6–25.4°C; 2026-12-02: 0 mm rain, 14.9–25.6°C; 2026-12-03: 0 mm rain, 14.8–25°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-11-30",
+      "time": "2026-12-01",
       "severity": "info",
       "place": "Biratnagar"
     },
     {
-      "id": "83913dcc3f52",
+      "id": "886be2676534",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
       "title": "Nepalgunj: no heavy rain expected (3-day peak 0 mm)",
-      "body": "2026-11-30: 0 mm rain, 13.1–24.4°C; 2026-12-01: 0 mm rain, 12.6–24°C; 2026-12-02: 0 mm rain, 11.6–23.5°C",
+      "body": "2026-12-01: 0 mm rain, 12.8–24.1°C; 2026-12-02: 0 mm rain, 11.6–23.5°C; 2026-12-03: 0 mm rain, 11.7–23.6°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-11-30",
+      "time": "2026-12-01",
       "severity": "info",
       "place": "Nepalgunj"
     }
