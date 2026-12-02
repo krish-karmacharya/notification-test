@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T00:06:32.499Z",
+  "updated": "2026-12-02T21:49:54.170Z",
   "mode": "live",
   "sources": {
     "nepal-police-1141": {
       "name": "Nepal Police road disruption notices",
       "tab": "roads",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 6
     },
     "dhm-warnings": {
       "name": "DHM weather warnings",
