@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-15T15:53:33.730Z",
+  "updated": "2026-12-16T07:35:00.195Z",
   "stale": false,
   "items": [
+    {
+      "id": "d802e5557dc5",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Damak-1, Jhapa",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "83f4c7b4d18c",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Kathmandu-4, Kathmandu",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "d77babd32560",
       "source": "BIPAD / NDRRMA alerts",
@@ -127,26 +147,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Lalitpur-22, Lalitpur",
       "body": "Basin:Bagmati\nElevation:1255\nWarning level:3.5\nWater level:3.515",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "0c0e9f07648a",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Godawari-14, Lalitpur",
-      "body": "Basin:Bagmati\nElevation:1332\nWarning level:1333.9\nWater level:1333.906",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "ae6c30ba1325",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Heavy Rainfall at Chhayanath Rara-4, Mugu",
-      "body": "Basin: Karnali \n Elevation: 2750",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
