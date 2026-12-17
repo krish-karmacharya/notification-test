@@ -1,81 +1,21 @@
 {
-  "updated": "2026-12-16T18:33:20.099Z",
+  "updated": "2026-12-17T00:41:52.404Z",
   "stale": false,
   "items": [
-    {
-      "id": "a3e317776d7e",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "004fe2db4821",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Hetauda-4, Makwanpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "072e25e8ed61",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "4b64ff772e78",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kirtipur-10, Kathmandu",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "bbc278c4953b",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Nepalgunj-13, Banke",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "b45a004887a5",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kathmandu-28, Kathmandu",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "acbca2d6d0e5",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lalitpur-25, Lalitpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
     {
       "id": "9e715d19da99",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Dhangadhi-1, Kailali",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "a3e317776d7e",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -147,6 +87,66 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Belbari-2, Morang",
       "body": "Basin:Keshaliya\nElevation:123\nWarning level:125.3\nWater level:125.819",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "f72e56b6798c",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Belbari-2, Morang",
+      "body": "Basin:Keshaliya\nElevation:123\nWarning level:125.3\nWater level:125.829",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "f72e56b6798c",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Belbari-2, Morang",
+      "body": "Basin:Keshaliya\nElevation:123\nWarning level:125.3\nWater level:125.561",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "b2d32c8451ec",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Road closed in Kaligandaki-1, Gulmi",
+      "body": "Road is closed due to Landslide",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "c62cc2e81ddb",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Chaukune-1, Surkhet",
+      "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "c62cc2e81ddb",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Chaukune-1, Surkhet",
+      "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "c62cc2e81ddb",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Chaukune-1, Surkhet",
+      "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
