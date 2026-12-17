@@ -1,31 +1,21 @@
 {
-  "updated": "2026-12-17T00:41:52.404Z",
+  "updated": "2026-12-17T06:48:26.532Z",
   "stale": false,
   "items": [
+    {
+      "id": "0042917bcdd5",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Birendranagar-7, Surkhet",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "9e715d19da99",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Dhangadhi-1, Kailali",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "a3e317776d7e",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "66c09e1995ff",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Ratnanagar-6, Chitwan",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -147,6 +137,16 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Chaukune-1, Surkhet",
       "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "f51fbfede2ed",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Bakaiya-5, Makwanpur",
+      "body": "Basin:Lalbakaiya\nElevation:82\nWarning level:273.2\nWater level:273.226",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
