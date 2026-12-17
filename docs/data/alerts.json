@@ -1,11 +1,71 @@
 {
-  "updated": "2026-12-17T06:48:26.532Z",
+  "updated": "2026-12-17T13:54:42.212Z",
   "stale": false,
   "items": [
+    {
+      "id": "072e25e8ed61",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "004fe2db4821",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Hetauda-4, Makwanpur",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "a960f95db95f",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Bhaktapur-1, Bhaktapur",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "0042917bcdd5",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Birendranagar-7, Surkhet",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "a3e317776d7e",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "4f7737fdafd7",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "418d84a4700f",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Janakpurdham-9, Dhanusa",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -87,66 +147,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Belbari-2, Morang",
       "body": "Basin:Keshaliya\nElevation:123\nWarning level:125.3\nWater level:125.829",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "f72e56b6798c",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Belbari-2, Morang",
-      "body": "Basin:Keshaliya\nElevation:123\nWarning level:125.3\nWater level:125.561",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "b2d32c8451ec",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Road closed in Kaligandaki-1, Gulmi",
-      "body": "Road is closed due to Landslide",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "c62cc2e81ddb",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Chaukune-1, Surkhet",
-      "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "c62cc2e81ddb",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Chaukune-1, Surkhet",
-      "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "c62cc2e81ddb",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Chaukune-1, Surkhet",
-      "body": "Basin:Karnali\nElevation:320\nWarning level:9.0\nWater level:100013.726562",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "f51fbfede2ed",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Bakaiya-5, Makwanpur",
-      "body": "Basin:Lalbakaiya\nElevation:82\nWarning level:273.2\nWater level:273.226",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
