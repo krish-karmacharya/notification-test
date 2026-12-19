@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-19T17:46:34.880Z",
+  "updated": "2026-12-19T20:44:50.452Z",
   "stale": false,
   "items": [
+    {
+      "id": "a3e317776d7e",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "acbca2d6d0e5",
       "source": "BIPAD / NDRRMA alerts",
@@ -33,16 +43,6 @@
       "place": ""
     },
     {
-      "id": "4b64ff772e78",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kirtipur-10, Kathmandu",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
       "id": "5eb774d1ad28",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Ghorahi-2, Dang",
@@ -66,16 +66,6 @@
       "id": "072e25e8ed61",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Lalitpur-10, Lalitpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "cf1b5cb7829a",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Jitpur Simara-4, Bara",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -147,6 +137,16 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.58",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.497",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
