@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-19T07:16:11.410Z",
+  "updated": "2026-12-19T13:27:26.880Z",
   "stale": false,
   "items": [
     {
-      "id": "e78b716cf635",
+      "id": "b45a004887a5",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:4.119",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "4f7737fdafd7",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "title": "Pollution Alert at Kathmandu-28, Kathmandu",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -43,10 +33,30 @@
       "place": ""
     },
     {
-      "id": "e78b716cf635",
+      "id": "4f7737fdafd7",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.605",
+      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "5eb774d1ad28",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Ghorahi-2, Dang",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "a960f95db95f",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Bhaktapur-1, Bhaktapur",
+      "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
@@ -63,9 +73,9 @@
       "place": ""
     },
     {
-      "id": "b45a004887a5",
+      "id": "a3e317776d7e",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kathmandu-28, Kathmandu",
+      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -73,10 +83,40 @@
       "place": ""
     },
     {
-      "id": "acbca2d6d0e5",
+      "id": "cf1b5cb7829a",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lalitpur-25, Lalitpur",
+      "title": "Pollution Alert at Jitpur Simara-4, Bara",
       "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "004fe2db4821",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Hetauda-4, Makwanpur",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:4.119",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.605",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
@@ -107,46 +147,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:4.785",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "5eb774d1ad28",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Ghorahi-2, Dang",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "e78b716cf635",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.58",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "e78b716cf635",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.497",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "e78b716cf635",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.647",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
