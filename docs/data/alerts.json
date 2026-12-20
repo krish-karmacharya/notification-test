@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-20T19:26:39.601Z",
+  "updated": "2026-12-20T22:38:35.200Z",
   "stale": false,
   "items": [
+    {
+      "id": "acbca2d6d0e5",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Lalitpur-25, Lalitpur",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "b45a004887a5",
       "source": "BIPAD / NDRRMA alerts",
@@ -137,16 +147,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.647",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "418d84a4700f",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Janakpurdham-9, Dhanusa",
-      "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
