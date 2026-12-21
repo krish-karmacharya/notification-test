@@ -1,21 +1,11 @@
 {
-  "updated": "2026-12-20T22:38:35.200Z",
+  "updated": "2026-12-21T01:44:16.124Z",
   "stale": false,
   "items": [
     {
-      "id": "acbca2d6d0e5",
+      "id": "072e25e8ed61",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lalitpur-25, Lalitpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "b45a004887a5",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kathmandu-28, Kathmandu",
+      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -26,6 +16,16 @@
       "id": "4b64ff772e78",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Kirtipur-10, Kathmandu",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "b45a004887a5",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Kathmandu-28, Kathmandu",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
