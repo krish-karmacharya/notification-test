@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:12:26.891Z",
+  "updated": "2026-12-22T15:11:11.016Z",
   "mode": "live",
   "sources": {
     "nepal-police-1141": {
@@ -23,8 +23,8 @@
     "bipad-alerts": {
       "name": "BIPAD / NDRRMA alerts",
       "tab": "alerts",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   }
 }
