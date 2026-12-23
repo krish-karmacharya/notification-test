@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:32:55.609Z",
+  "updated": "2026-12-23T20:20:50.109Z",
   "stale": false,
   "items": [
     {
@@ -13,29 +13,9 @@
       "place": ""
     },
     {
-      "id": "0042917bcdd5",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Birendranagar-7, Surkhet",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
       "id": "b45a004887a5",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Kathmandu-28, Kathmandu",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "6c17c9a7ddb8",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Gharapjhong-5, Mustang",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -66,16 +46,6 @@
       "id": "9e715d19da99",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Dhangadhi-1, Kailali",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "4f7737fdafd7",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Bharatpur-12, Chitwan",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -147,6 +117,36 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.549",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.563",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:4.785",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.58",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
