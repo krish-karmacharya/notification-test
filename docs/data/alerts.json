@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T20:55:44.181Z",
-  "stale": true,
+  "updated": "2026-12-23T00:56:45.303Z",
+  "stale": false,
   "items": [
     {
-      "id": "4f7737fdafd7",
+      "id": "a3e317776d7e",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "title": "Pollution Alert at Dhankuta-5, Dhankuta",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -13,9 +13,19 @@
       "place": ""
     },
     {
-      "id": "cf1b5cb7829a",
+      "id": "5eb774d1ad28",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Jitpur Simara-4, Bara",
+      "title": "Pollution Alert at Ghorahi-2, Dang",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "072e25e8ed61",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -33,9 +43,9 @@
       "place": ""
     },
     {
-      "id": "072e25e8ed61",
+      "id": "4b64ff772e78",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
+      "title": "Pollution Alert at Kirtipur-10, Kathmandu",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -56,16 +66,6 @@
       "id": "a960f95db95f",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Bhaktapur-1, Bhaktapur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "4b64ff772e78",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kirtipur-10, Kathmandu",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
