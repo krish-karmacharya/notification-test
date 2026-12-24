@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-24T14:35:37.480Z",
+  "updated": "2026-12-24T20:24:19.835Z",
   "stale": false,
   "items": [
+    {
+      "id": "0042917bcdd5",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Birendranagar-7, Surkhet",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "4f7737fdafd7",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "b45a004887a5",
       "source": "BIPAD / NDRRMA alerts",
@@ -33,29 +53,9 @@
       "place": ""
     },
     {
-      "id": "f97c4415b0be",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Rapti-3, Dang",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
       "id": "072e25e8ed61",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Lalitpur-10, Lalitpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "4f7737fdafd7",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Bharatpur-12, Chitwan",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -103,16 +103,6 @@
       "place": ""
     },
     {
-      "id": "66c09e1995ff",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Ratnanagar-6, Chitwan",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
       "id": "83932300b892",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Kalimati-7, Salyan",
@@ -147,6 +137,16 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.605",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.549",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
