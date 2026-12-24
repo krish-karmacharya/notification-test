@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-24T00:35:33.386Z",
+  "updated": "2026-12-24T06:56:06.383Z",
   "stale": false,
   "items": [
+    {
+      "id": "4f7737fdafd7",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
     {
       "id": "4b64ff772e78",
       "source": "BIPAD / NDRRMA alerts",
@@ -36,16 +46,6 @@
       "id": "072e25e8ed61",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Lalitpur-10, Lalitpur",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "9e715d19da99",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Dhangadhi-1, Kailali",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
