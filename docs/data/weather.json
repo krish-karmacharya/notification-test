@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:20:50.109Z",
+  "updated": "2026-12-24T00:35:33.386Z",
   "stale": false,
   "items": [
     {
@@ -33,10 +33,10 @@
       "place": "Biratnagar"
     },
     {
-      "id": "c154dd318a7f",
+      "id": "1b38dc13a95c",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
-      "title": "Nepalgunj: no heavy rain expected (3-day peak 0.3 mm)",
-      "body": "2026-12-24: 0.3 mm rain, 8.7–22°C; 2026-12-25: 0 mm rain, 12.9–22.1°C; 2026-12-26: 0 mm rain, 11.9–23.6°C",
+      "title": "Nepalgunj: no heavy rain expected (3-day peak 0 mm)",
+      "body": "2026-12-24: 0 mm rain, 8.7–22°C; 2026-12-25: 0 mm rain, 12.9–22.1°C; 2026-12-26: 0 mm rain, 11.9–23.6°C",
       "url": "https://open-meteo.com/",
       "time": "2026-12-24",
       "severity": "info",
