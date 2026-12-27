@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:35:29.081Z",
+  "updated": "2026-12-27T00:15:59.279Z",
   "stale": false,
   "items": [
     {
@@ -56,16 +56,6 @@
       "id": "d802e5557dc5",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Damak-1, Jhapa",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "418d84a4700f",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Janakpurdham-9, Dhanusa",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -147,6 +137,16 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.549",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.563",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
