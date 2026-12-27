@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-27T13:45:55.563Z",
+  "updated": "2026-12-27T18:39:55.367Z",
   "stale": false,
   "items": [
     {
-      "id": "004fe2db4821",
+      "id": "072e25e8ed61",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Hetauda-4, Makwanpur",
+      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "acbca2d6d0e5",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Lalitpur-25, Lalitpur",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -46,26 +56,6 @@
       "id": "b45a004887a5",
       "source": "BIPAD / NDRRMA alerts",
       "title": "Pollution Alert at Kathmandu-28, Kathmandu",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "0042917bcdd5",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Birendranagar-7, Surkhet",
-      "body": "AQI value is greater than 150",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "072e25e8ed61",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lalitpur-10, Lalitpur",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -147,6 +137,16 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:4.119",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "e78b716cf635",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Gaurishankar-9, Dolakha",
+      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.605",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
