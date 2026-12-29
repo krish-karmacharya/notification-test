@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-29T11:52:35.094Z",
+  "updated": "2026-12-29T19:26:55.873Z",
   "stale": false,
   "items": [
     {
-      "id": "b2543518614f",
+      "id": "352f294c570c",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
-      "title": "Kathmandu: no heavy rain expected (3-day peak 0.1 mm)",
-      "body": "2026-12-29: 0.1 mm rain, 10.4–19.2°C; 2026-12-30: 0 mm rain, 9.6–18.8°C; 2026-12-31: 0 mm rain, 7.3–19°C",
+      "title": "Kathmandu: no heavy rain expected (3-day peak 0 mm)",
+      "body": "2026-12-30: 0 mm rain, 10.3–19°C; 2026-12-31: 0 mm rain, 7.1–19.2°C; 2027-01-01: 0 mm rain, 8.6–19°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-12-29",
+      "time": "2026-12-30",
       "severity": "info",
       "place": "Kathmandu"
     },
     {
-      "id": "514503745c5b",
+      "id": "bebb865d5cbd",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
-      "title": "Pokhara: no heavy rain expected (3-day peak 0.3 mm)",
-      "body": "2026-12-29: 0.3 mm rain, 9.8–21.6°C; 2026-12-30: 0 mm rain, 5.9–21.1°C; 2026-12-31: 0 mm rain, 8.8–18.7°C",
+      "title": "Pokhara: no heavy rain expected (3-day peak 0 mm)",
+      "body": "2026-12-30: 0 mm rain, 6–21.3°C; 2026-12-31: 0 mm rain, 8.5–19.3°C; 2027-01-01: 0 mm rain, 6.7–18.8°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-12-29",
+      "time": "2026-12-30",
       "severity": "info",
       "place": "Pokhara"
     },
     {
-      "id": "1fed98b3dbff",
+      "id": "2fc3765681c0",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
-      "title": "Biratnagar: no heavy rain expected (3-day peak 0.2 mm)",
-      "body": "2026-12-29: 0.2 mm rain, 16.5–25.1°C; 2026-12-30: 0 mm rain, 14.6–24.1°C; 2026-12-31: 0 mm rain, 13.3–21.5°C",
+      "title": "Biratnagar: no heavy rain expected (3-day peak 0 mm)",
+      "body": "2026-12-30: 0 mm rain, 14.8–23.3°C; 2026-12-31: 0 mm rain, 13.3–20.8°C; 2027-01-01: 0 mm rain, 11.9–20.6°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-12-29",
+      "time": "2026-12-30",
       "severity": "info",
       "place": "Biratnagar"
     },
     {
-      "id": "183a22473c31",
+      "id": "8da1bc88e2f0",
       "source": "Open-Meteo rain forecast (unofficial fallback)",
-      "title": "Nepalgunj: no heavy rain expected (3-day peak 4 mm)",
-      "body": "2026-12-29: 4 mm rain, 11.9–20.3°C; 2026-12-30: 0 mm rain, 10.7–21.1°C; 2026-12-31: 0 mm rain, 9.9–18.7°C",
+      "title": "Nepalgunj: no heavy rain expected (3-day peak 0 mm)",
+      "body": "2026-12-30: 0 mm rain, 11.9–21°C; 2026-12-31: 0 mm rain, 9.5–18.8°C; 2027-01-01: 0 mm rain, 9.4–19.3°C",
       "url": "https://open-meteo.com/",
-      "time": "2026-12-29",
+      "time": "2026-12-30",
       "severity": "info",
       "place": "Nepalgunj"
     }
