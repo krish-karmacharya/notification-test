@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-30T00:54:21.290Z",
+  "updated": "2026-12-30T07:30:32.025Z",
   "stale": false,
   "items": [
     {
-      "id": "9e715d19da99",
+      "id": "cf1b5cb7829a",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Dhangadhi-1, Kailali",
+      "title": "Pollution Alert at Jitpur Simara-4, Bara",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "4b64ff772e78",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Kirtipur-10, Kathmandu",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -137,16 +147,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.58",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "e78b716cf635",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.497",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
