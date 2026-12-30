@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T07:30:32.025Z",
+  "updated": "2026-12-30T15:48:21.917Z",
   "stale": false,
   "items": [
     {
-      "id": "cf1b5cb7829a",
+      "id": "b45a004887a5",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Jitpur Simara-4, Bara",
+      "title": "Pollution Alert at Kathmandu-28, Kathmandu",
       "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
@@ -13,10 +13,40 @@
       "place": ""
     },
     {
-      "id": "4b64ff772e78",
+      "id": "a960f95db95f",
       "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Kirtipur-10, Kathmandu",
+      "title": "Pollution Alert at Bhaktapur-1, Bhaktapur",
       "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "4f7737fdafd7",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Bharatpur-12, Chitwan",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "9e715d19da99",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Pollution Alert at Dhangadhi-1, Kailali",
+      "body": "AQI value is greater than 150",
+      "url": "https://bipad.gov.np/",
+      "time": null,
+      "severity": "info",
+      "place": ""
+    },
+    {
+      "id": "746665a58b67",
+      "source": "BIPAD / NDRRMA alerts",
+      "title": "Flood warning at Khajura-3, Banke",
+      "body": "Basin:Karnali\nElevation:141\nWarning level:6.0\nWater level:100006.65625",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
@@ -47,16 +77,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Surunga-4, Saptari",
       "body": "Basin:Balan-Khado\nElevation:103\nWarning level:105.0\nWater level:1299.232",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "51b4ce3a3da7",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Pollution Alert at Lumbini Sanskritik Development Area-99, Rupandehi",
-      "body": "AQI value is greater than 150",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
@@ -127,26 +147,6 @@
       "source": "BIPAD / NDRRMA alerts",
       "title": "Flood warning at Gaurishankar-9, Dolakha",
       "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.563",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "e78b716cf635",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:4.785",
-      "url": "https://bipad.gov.np/",
-      "time": null,
-      "severity": "info",
-      "place": ""
-    },
-    {
-      "id": "e78b716cf635",
-      "source": "BIPAD / NDRRMA alerts",
-      "title": "Flood warning at Gaurishankar-9, Dolakha",
-      "body": "Basin:Koshi\nElevation:4460\nWarning level:3.0\nWater level:3.58",
       "url": "https://bipad.gov.np/",
       "time": null,
       "severity": "info",
